@@ -28,5 +28,5 @@ document.getElementById("loginForm").addEventListener("submit", function(e){
     localStorage.setItem("loggedUser", JSON.stringify(user));
 
     alert("Login Successful 🎉");
-    window.location.href = "home.html";
+    window.location.href = "index.html";
 });

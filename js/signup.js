@@ -69,5 +69,7 @@ document.getElementById("registerForm").addEventListener("submit", function(e){
     localStorage.setItem("users", JSON.stringify(users));
 
     alert("Registered Successfully 🎉");
+    window.location.href = "login.html";
     document.getElementById("registerForm").reset();
+
 });

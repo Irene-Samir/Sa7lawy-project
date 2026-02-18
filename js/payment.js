@@ -80,7 +80,7 @@ window.confirmPayment = function() {
 
     // إعطاء وقت قصير قبل التحويل عشان يظهر التحديث (اختياري 100ms)
     setTimeout(() => {
-        location.href = "home.html";
+        location.href = "index.html";
     }, 100);
 }
 
